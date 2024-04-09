@@ -35,7 +35,7 @@ Here is possible stack for this project:
 
 # CI/CD
 * Jenkis
-* GitLab Actions ??
+* GitHub Actions ??
  
 # Monitoring
 * Logging(Kibana(ELK stack))
