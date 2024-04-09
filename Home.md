@@ -2,8 +2,8 @@ Welcome to the healtCareProject wiki!
 Here is possible stack for this project:
 
 # Arhitecture
-* Microservices(recilience)
-* Desributed transactions
+* Microservices (recilience)
+* Disributed transactions
 * Domain Drive Design
 
 # Languages
