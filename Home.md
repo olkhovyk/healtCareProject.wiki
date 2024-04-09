@@ -1,11 +1,19 @@
 Welcome to the healtCareProject wiki!
 Here is possible stack for this project:
 
+# Arhitecture
+* Microservices(recilience)
+* Desributed transactions
+* Domain Drive Design
+
 # Languages
 * Java + REACTIVE WEB SERVER (Spring stack + another stack, Gradle)
 * Go
 * Python
 * Kotlin
+
+# UI
+* React
 
 # Protocols
 * Rest
@@ -32,12 +40,5 @@ Here is possible stack for this project:
 # Monitoring
 * Logging(Kibana(ELK stack))
 * Grafana
- 
-# UI
-* React
 
-# Arhitecture
-* Microservices(recilience)
-* Desributed transactions
-* Domain Drive Design
  
